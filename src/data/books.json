@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-10",
+  "syncedAt": "2026-12-11",
   "source": "notion-api",
   "books": [
     {
@@ -2340,7 +2340,7 @@
       "date": "2019-01-01",
       "recommend": false,
       "misogi": false,
-      "cover": null
+      "cover": "/covers/the-upside-of-stress.jpg"
     },
     {
       "title": "The Accidental Superpower",
@@ -3495,7 +3495,7 @@
       "date": "2017-01-01",
       "recommend": true,
       "misogi": false,
-      "cover": null
+      "cover": "/covers/the-unbearable-lightness-of-being.jpg"
     },
     {
       "title": "Billion Dollar Spy",
