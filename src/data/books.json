@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-13",
+  "syncedAt": "2026-12-14",
   "source": "notion-api",
   "books": [
     {
@@ -8,14 +8,29 @@
       "subtitle": "",
       "tagline": "",
       "takeaway": "",
-      "rating": null,
-      "status": "Reading",
+      "rating": 4,
+      "status": "Read",
       "type": "Non Fiction",
       "pages": null,
       "date": "2026-11-14",
       "recommend": false,
       "misogi": false,
       "cover": "/covers/taking-manhattan.jpg"
+    },
+    {
+      "title": "King, Warrior, Magician, Lover",
+      "author": "Robert Moore & Douglas Gillette",
+      "subtitle": "",
+      "tagline": "",
+      "takeaway": "",
+      "rating": 5,
+      "status": "Read",
+      "type": "Spiritual",
+      "pages": null,
+      "date": "2026-11-13",
+      "recommend": false,
+      "misogi": false,
+      "cover": "/covers/king-warrior-magician-lover.jpg"
     },
     {
       "title": "The AGI Chronicles",
@@ -91,21 +106,6 @@
       "recommend": false,
       "misogi": false,
       "cover": "/covers/1929.jpg"
-    },
-    {
-      "title": "King, Warrior, Magician, Lover",
-      "author": "Robert Moore & Douglas Gillette",
-      "subtitle": "",
-      "tagline": "",
-      "takeaway": "",
-      "rating": null,
-      "status": "Reading",
-      "type": null,
-      "pages": null,
-      "date": "2025-11-08",
-      "recommend": false,
-      "misogi": false,
-      "cover": "/covers/king-warrior-magician-lover.jpg"
     },
     {
       "title": "The Goldfinch",
