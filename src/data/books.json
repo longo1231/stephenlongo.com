@@ -3,6 +3,21 @@
   "source": "notion-api",
   "books": [
     {
+      "title": "Moby Dick",
+      "author": "Herman Melville",
+      "subtitle": "",
+      "tagline": "",
+      "takeaway": "",
+      "rating": null,
+      "status": "To Read",
+      "type": null,
+      "pages": null,
+      "date": "2027-03-03",
+      "recommend": false,
+      "misogi": false,
+      "cover": "/covers/moby-dick.jpg"
+    },
+    {
       "title": "Taking Manhattan",
       "author": "Russell Shorto",
       "subtitle": "",
