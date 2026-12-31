@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-30",
+  "syncedAt": "2026-12-31",
   "source": "notion-api",
   "books": [
     {
@@ -570,7 +570,7 @@
       "date": "2023-09-10",
       "recommend": false,
       "misogi": false,
-      "cover": null
+      "cover": "/covers/the-hidden-life-of-trees.jpg"
     },
     {
       "title": "Breakthrough",
@@ -3975,7 +3975,7 @@
       "date": "2017-01-01",
       "recommend": true,
       "misogi": false,
-      "cover": null
+      "cover": "/covers/the-hidden-life-of-trees.jpg"
     },
     {
       "title": "The Path - Chinese Philosophers",
